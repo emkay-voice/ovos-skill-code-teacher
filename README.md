@@ -44,6 +44,25 @@ functions and lists, and from 4th grade reading Python.
 
 [The guide](docs/guide/README.md) ([PDF](docs/guide/emkay-code-teacher-guide.pdf)): how a lesson goes, the lessons in Emkay Blocks and Emkay Code, a lesson plan per level with discussion questions, every topic with its questions, answers and explanations, the programs on the screen, the curriculum map, a worksheet per level and the answers to "what is …?". Most of it is generated from the teacher itself (`tools/make_guide.py`).
 
+## Keeping children safe, and calm mode
+
+Like every Emkay teacher, it is built on
+[ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core), and so
+it has teacher-core's **safety layer**, which can't be turned off. If a child
+tells something serious – someone hurts them, they are afraid at home, they
+are being bullied, they want to hurt themselves – in the middle of a lesson
+too, the teacher answers calmly and kindly, never asks about it and never
+promises to keep it a secret, points to a grown-up the child feels safe with,
+gives the children's helpline of the child's country and the emergency
+number, and stops. Nothing about it is kept – not even where parents can see
+the progress. The texts are not yet reviewed by people who work with
+children. See [teacher-core's docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md).
+
+A parent can turn on **calm mode** per learner in the control panel – short
+sentences, the same words each time, the plan said first, more time to answer
+– and **"I need a break"** works for every child. See
+[teacher-core's docs/calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md).
+
 ## Settings
 
 In the control panel, under *Code teacher*: the learners and their progress (as PDF), problems per
