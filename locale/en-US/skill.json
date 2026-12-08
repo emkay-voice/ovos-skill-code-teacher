@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Code Teacher",
+ "description": "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen. Answers questions like \"what is a loop?\", and opens the matching lesson in Emkay Blocks to try it yourself.",
+ "examples": [
+  "Teach me programming",
+  "What is a loop?",
+  "How do you make a loop in Python?",
+  "What is a variable?",
+  "Programming quiz",
+  "Let's practise reading code"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

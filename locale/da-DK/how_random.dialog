@@ -1,0 +1,1 @@
+I Python skriver du import random, og random.randint(1, 6) vælger et tal fra 1 til 6 – en terning.

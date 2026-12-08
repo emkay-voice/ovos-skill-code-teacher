@@ -1,0 +1,10 @@
+# read_code, easy to hard.
+- id: basic
+  grade: g4
+  params: {level: basic}
+- id: more
+  grade: g5
+  params: {level: more}
+- id: hard
+  grade: g7
+  params: {level: hard}

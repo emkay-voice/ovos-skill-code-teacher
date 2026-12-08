@@ -1,0 +1,7 @@
+# steps, easy to hard.
+- id: basic
+  grade: k
+  params: {set: basic}
+- id: more
+  grade: g1
+  params: {set: more}

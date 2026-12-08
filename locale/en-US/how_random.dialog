@@ -1,0 +1,1 @@
+In Python you import random, and random.randint(1, 6) picks a number from 1 to 6 – a die.

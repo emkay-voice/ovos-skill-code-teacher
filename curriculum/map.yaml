@@ -1,0 +1,44 @@
+# What children can learn about programming, year by year – after the
+# "teknologiforståelse" of the Danish curricula from 2027/28 and the Code
+# Teacher plan: the youngest with the ideas (steps, loops, choosing, events),
+# the middle years with variables, functions and lists, and from 4th grade
+# reading real Python. Every topic has a lesson in Emkay Blocks to try.
+k:
+- goal: what_is_a_program
+  practise: [steps/basic]
+- {goal: try_blocks, kind: practical, activity: activity_blocks}
+g1:
+- goal: do_it_again
+  practise: [loops/basic]
+- goal: choosing
+  practise: [conditions/basic]
+- goal: steps_more
+  practise: [steps/more]
+g2:
+- goal: remember_it
+  practise: [variables/basic]
+- goal: when_it_starts
+  practise: [events/basic]
+- goal: bugs
+  practise: [bugs/basic]
+- goal: loops_and_choices
+  practise: [loops/more, conditions/more]
+g3:
+- goal: own_blocks
+  practise: [functions/basic]
+- goal: lists
+  practise: [lists/basic]
+- goal: variables_events_bugs
+  practise: [variables/more, events/more, bugs/more]
+g4:
+- goal: read_code
+  practise: [read_code/basic]
+- goal: functions_lists_more
+  practise: [functions/more, lists/more]
+- {goal: try_code, kind: practical, activity: activity_code}
+g5:
+- goal: read_code_more
+  practise: [read_code/more]
+g7:
+- goal: read_code_hard
+  practise: [read_code/hard]

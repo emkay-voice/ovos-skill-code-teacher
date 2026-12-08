@@ -1,0 +1,1 @@
+In an OpenVoiceOS skill, an intent handler is an event: when the sentence in hello.intent is said, the function under it runs.

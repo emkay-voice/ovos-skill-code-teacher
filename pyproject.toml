@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-code-teacher"
+version = "0.1.0a1"
+description = "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and reading real Python on the screen. Answers questions like \"what is a loop?\" and opens the lesson in Emkay Blocks to try it. Made for Emkay, works on any OpenVoiceOS."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "emkay", "education", "programming", "coding", "python", "teacher", "kids"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-teacher-core[skill]>=0.1.0a22",
+    "ovos-workshop>=0.0.15,<10.0.0",
+    "segno>=1.5",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-code-teacher"
+Issues = "https://github.com/emkay-voice/ovos-skill-code-teacher/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-code-teacher.emkay-voice" = "ovos_skill_code_teacher:CodeTeacherSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_code_teacher", "ovos_skill_code_teacher.engines"]
+
+[tool.setuptools.package-dir]
+ovos_skill_code_teacher = ""
+"ovos_skill_code_teacher.engines" = "engines"
+
+[tool.setuptools.package-data]
+ovos_skill_code_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "*.json", "*.png", "*.svg"]

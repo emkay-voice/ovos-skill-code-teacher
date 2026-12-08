@@ -1,0 +1,1 @@
+range({n}) counts {n} times – so the line inside the loop is done {n} times.

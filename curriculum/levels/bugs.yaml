@@ -1,0 +1,7 @@
+# bugs, easy to hard.
+- id: basic
+  grade: g2
+  params: {set: basic}
+- id: more
+  grade: g3
+  params: {set: more}

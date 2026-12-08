@@ -1,0 +1,18 @@
+{
+ "controlpanel": 1,
+ "id": "code-teacher",
+ "title": "code.title",
+ "group": "everyday",
+ "order": 64,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.code.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "code.intro"
+  },
+  {
+   "type": "teacher-core"
+  }
+ ]
+}
