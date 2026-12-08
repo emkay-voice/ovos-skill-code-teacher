@@ -1,0 +1,1 @@
+En una skill de OpenVoiceOS, un manejador de intención es un evento: cuando se dice la frase de hello.intent, se ejecuta la función de debajo.

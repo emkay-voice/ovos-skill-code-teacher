@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Programmeerleraar",
+ "description": "Een geduldige leraar programmeren: wat een programma is, lussen, als en anders, variabelen, gebeurtenissen, functies en lijsten – en vanaf groep 6 echte Python lezen op het scherm. Beantwoordt vragen als \"wat is een lus?\" en opent de bijbehorende les in Emkay Blocks, zodat je het zelf kunt proberen.",
+ "examples": [
+  "Leer me programmeren",
+  "Wat is een lus?",
+  "Hoe maak je een lus in Python?",
+  "Wat is een variabele?",
+  "Programmeerquiz",
+  "Laten we code lezen oefenen"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

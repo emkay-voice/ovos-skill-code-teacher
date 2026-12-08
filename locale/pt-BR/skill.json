@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de programação",
+ "description": "Um professor paciente de programação: o que é um programa, laços, se e senão, variáveis, eventos, funções e listas – e a partir do 4º ano, ler Python de verdade na tela. Responde a perguntas como \"o que é um laço?\" e abre a lição certa no Emkay Blocks para você testar sozinho.",
+ "examples": [
+  "Me ensine a programar",
+  "O que é um laço?",
+  "Como se faz um laço em Python?",
+  "O que é uma variável?",
+  "Quiz de programação",
+  "Vamos praticar a leitura de código"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

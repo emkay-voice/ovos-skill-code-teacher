@@ -1,0 +1,1 @@
+I Python skriver du import random, och random.randint(1, 6) väljer ett tal från 1 till 6 – en tärning.
