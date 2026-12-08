@@ -6,9 +6,6 @@ loop?", it explains with an example from the assistant's own world, and opens th
 in [Emkay Blocks](https://blocks.emkay.ai) to try it yourself. Made for [Emkay](https://emkay.ai),
 works on any OpenVoiceOS.
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
 ## Examples
 
 - "Teach me programming" – a lesson that fits the learner: I show you, we do one together, you practise
