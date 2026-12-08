@@ -25,7 +25,7 @@ Most of this guide – every topic, its questions, the right answers, what the t
 
 - It is **not a replacement for a teacher.** It is a patient helper, and a way to show programming on something children already talk to.
 - It is **not a full computer science course.** It covers the ideas of programming in the Danish *teknologiforståelse* and the first steps in Python; algorithms, data and networks are for other material (and Emkay's AI Teacher).
-- It is **new** (alpha). Every lesson and every question is checked by automated tests in all 14 languages, but it has not been tried in a classroom study yet. We would be glad of teachers who try it and tell us what is wrong.
+- It is **new**. Every lesson and every question is checked by automated tests in all 14 languages, but it has not been tried in a classroom study yet. We would be glad of teachers who try it and tell us what is wrong.
 
 ## How this guide is built
 

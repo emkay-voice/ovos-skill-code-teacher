@@ -14,6 +14,6 @@ English, Danish, German, Swedish, Norwegian, Dutch, French, Spanish, Italian, Po
 
 - **Emkay Blocks:** open [blocks.emkay.ai](https://blocks.emkay.ai) and press *Learn to code*. No installation; it works on a tablet.
 - **Emkay Code:** open [code.emkay.ai](https://code.emkay.ai) and say *Learn to code…*.
-- **The teacher on Emkay:** open [app.emkay.ai](https://app.emkay.ai), install the Code Teacher, and say "teach me programming" or "what is a loop?".
+- **The teacher on Emkay:** open [app.emkay.ai/?install=ovos-skill-code-teacher](https://app.emkay.ai/?install=ovos-skill-code-teacher) – Emkay offers to install the teacher – and say "teach me programming" or "what is a loop?".
 - **On any OpenVoiceOS:** `pip install ovos-skill-code-teacher`. The lessons by voice and the answers to "what is …?" work everywhere; the code and the QR code need a screen.
 - **The code** and this guide are at [github.com/emkay-voice/ovos-skill-code-teacher](https://github.com/emkay-voice/ovos-skill-code-teacher), the lessons at [github.com/emkay-voice/blocks](https://github.com/emkay-voice/blocks) (`learn/`). Issues and corrections are welcome.
