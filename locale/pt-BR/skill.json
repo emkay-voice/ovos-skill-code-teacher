@@ -8,12 +8,17 @@
  "name": "Professor de programação",
  "description": "Um professor paciente de programação: o que é um programa, laços, se e senão, variáveis, eventos, funções e listas – e a partir do 4º ano, ler Python de verdade na tela. Responde a perguntas como \"o que é um laço?\" e abre a lição certa no Emkay Blocks para você testar sozinho.",
  "examples": [
-  "Me ensine a programar",
+  "Me ensina programação.",
+  "Você pode me ensinar os laços?",
+  "Bora fazer uns exercícios das variáveis?",
+  "Me explica se e senão de novo.",
+  "Vamos revisar as funções.",
+  "Hora da escola!",
+  "O que a gente vai aprender hoje?",
   "O que é um laço?",
   "Como se faz um laço em Python?",
   "O que é uma variável?",
-  "Quiz de programação",
-  "Vamos praticar a leitura de código"
+  "Quiz de programação"
  ],
  "tags": [
   "emkay",

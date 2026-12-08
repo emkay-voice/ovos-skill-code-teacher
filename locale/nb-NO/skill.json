@@ -8,12 +8,17 @@
  "name": "Programmeringslærer",
  "description": "En tålmodig lærer i programmering: hva et program er, løkker, hvis og ellers, variabler, hendelser, funksjoner og lister – og fra 4. trinn å lese ekte Python på skjermen. Svarer på spørsmål som \"hva er en løkke?\" og åpner leksjonen som hører til i Emkay Blocks, så du kan prøve selv.",
  "examples": [
-  "Lær meg programmering",
+  "Lær meg programmering.",
+  "Kan du lære meg løkker?",
+  "Skal vi gjøre noen oppgaver i variabler?",
+  "Forklar hvis og ellers en gang til.",
+  "La oss repetere funksjoner.",
+  "Det er skoletid!",
+  "Hva skal vi lære i dag?",
   "Hva er en løkke?",
   "Hvordan lager man en løkke i Python?",
   "Hva er en variabel?",
-  "Programmeringsquiz",
-  "La oss øve på å lese kode"
+  "Programmeringsquiz"
  ],
  "tags": [
   "emkay",

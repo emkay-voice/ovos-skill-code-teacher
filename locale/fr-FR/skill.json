@@ -8,12 +8,17 @@
  "name": "Professeur de programmation",
  "description": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Répond à des questions comme « qu'est-ce qu'une boucle ? » et ouvre la leçon correspondante dans Emkay Blocks pour essayer soi-même.",
  "examples": [
-  "Apprends-moi la programmation",
+  "Apprends-moi la programmation.",
+  "Tu peux m'apprendre les boucles ?",
+  "On fait quelques exercices des variables ?",
+  "Explique-moi encore si et sinon.",
+  "On révise les fonctions ?",
+  "C'est l'heure de l'école !",
+  "Qu'est-ce qu'on apprend aujourd'hui ?",
   "Qu'est-ce qu'une boucle ?",
   "Comment on fait une boucle en Python ?",
   "Qu'est-ce qu'une variable ?",
-  "Quiz de programmation",
-  "Entraînons-nous à lire du code"
+  "Quiz de programmation"
  ],
  "tags": [
   "emkay",

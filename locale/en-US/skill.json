@@ -8,12 +8,17 @@
  "name": "Code Teacher",
  "description": "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen. Answers questions like \"what is a loop?\", and opens the matching lesson in Emkay Blocks to try it yourself.",
  "examples": [
-  "Teach me programming",
+  "Teach me programming.",
+  "Can you teach me loops?",
+  "Shall we do some variables exercises?",
+  "Explain if and else to me.",
+  "Let's revise functions.",
+  "School time!",
+  "What shall we learn today?",
   "What is a loop?",
   "How do you make a loop in Python?",
   "What is a variable?",
-  "Programming quiz",
-  "Let's practise reading code"
+  "Programming quiz"
  ],
  "tags": [
   "emkay",

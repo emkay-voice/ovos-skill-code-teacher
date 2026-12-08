@@ -8,12 +8,17 @@
  "name": "Insegnante di programmazione",
  "description": "Un insegnante paziente di programmazione: cos'è un programma, i cicli, se e altrimenti, le variabili, gli eventi, le funzioni e le liste – e dalla quarta elementare, leggere vero Python sullo schermo. Risponde a domande come \"cos'è un ciclo?\" e apre la lezione giusta in Emkay Blocks per provarlo da solo.",
  "examples": [
-  "Insegnami a programmare",
+  "Insegnami programmazione.",
+  "Mi insegni i cicli?",
+  "Facciamo qualche esercizio delle variabili?",
+  "Spiegami se e altrimenti un'altra volta.",
+  "Ripassiamo le funzioni.",
+  "È ora di scuola!",
+  "Cosa impariamo oggi?",
   "Cos'è un ciclo?",
   "Come si fa un ciclo in Python?",
   "Cos'è una variabile?",
-  "Quiz di programmazione",
-  "Esercitiamoci a leggere il codice"
+  "Quiz di programmazione"
  ],
  "tags": [
   "emkay",

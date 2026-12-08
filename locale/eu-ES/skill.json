@@ -8,9 +8,15 @@
  "name": "Programazio irakaslea",
  "description": "Programazio irakasle pazientea: zer den programa bat, begiztak, baldin eta bestela, aldagaiak, gertaerak, funtzioak eta zerrendak – eta Lehen Hezkuntzako 4. mailatik aurrera, benetako Python pantailan irakurtzea. \"Zer da begizta bat?\" bezalako galderak erantzuten ditu, eta Emkay Blocks-en dagokion ikasgaia irekitzen du zuk zeuk probatzeko.",
  "examples": [
+  "Irakatsi iezadazu programazioa.",
+  "Begiztak irakatsiko al didazu?",
+  "Aldagaiak ariketa batzuk egingo ditugu?",
+  "Azaldu iezadazu baldin eta bestela berriro.",
+  "Funtzioak errepasatu dezagun.",
+  "Eskola ordua da!",
+  "Zer ikasiko dugu gaur?",
   "Irakatsi programatzen",
   "Zer da begizta bat?",
-  "Nola egiten da begizta bat Pythonen?",
   "Zer da aldagai bat?",
   "Programazio lehiaketa",
   "Ariketa dezagun kodea irakurtzen"

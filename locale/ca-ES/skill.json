@@ -8,12 +8,17 @@
  "name": "Professor de programació",
  "description": "Un professor pacient de programació: què és un programa, els bucles, si i si no, les variables, els esdeveniments, les funcions i les llistes – i des de 4t de primària, llegir Python de veritat a la pantalla. Respon preguntes com \"què és un bucle?\" i obre la lliçó que toca a Emkay Blocks perquè ho provis tu mateix.",
  "examples": [
-  "Ensenya'm a programar",
+  "Ensenya'm programació.",
+  "Em pots ensenyar els bucles?",
+  "Fem uns exercicis de les variables?",
+  "Explica'm si i si no una altra vegada.",
+  "Repassem les funcions.",
+  "És hora d'anar a l'escola!",
+  "Què aprendrem avui?",
   "Què és un bucle?",
   "Com es fa un bucle en Python?",
   "Què és una variable?",
-  "Concurs de programació",
-  "Practiquem a llegir codi"
+  "Concurs de programació"
  ],
  "tags": [
   "emkay",
