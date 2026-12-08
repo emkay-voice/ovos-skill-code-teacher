@@ -1,8 +1,9 @@
-"""Writes the code teacher's texts in English and Danish (locale/<lang>/).
-The other Emkay languages follow.
+"""Writes the code teacher's texts (locale/<lang>/): English and Danish here, the other
+Emkay languages in tools/lang/<lang>.py (TEXTS and SKILL).
 
     python tools/make_locale.py
 """
+import importlib.util
 import json
 import sys
 from pathlib import Path
@@ -382,14 +383,28 @@ def write(lang: str, texts: dict, meta: dict):
     skill = {"skill_id": "ovos-skill-code-teacher.emkay-voice",
              "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
              "package_name": "ovos-skill-code-teacher", "pip_spec": "ovos-skill-code-teacher",
-             "license": "Apache-2.0", "author": "emkay-voice", **meta,
+             "license": "Apache-2.0", "author": "emkay-voice", **{k: v for k, v in meta.items() if k != "intro"},
              "tags": ["emkay", "education", "programming", "coding", "python", "teacher", "kids"],
              "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"}
     (d / "skill.json").write_text(json.dumps(skill, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # the settings page: teacher-core's own words are kept, the code teacher's title and intro are written
+    panel = d / "controlpanel.json"
+    if "intro" in meta:
+        texts = json.loads(panel.read_text(encoding="utf-8")) if panel.exists() else {}
+        texts.update({"code.title": meta["name"], "code.intro": meta["intro"]})
+        panel.write_text(json.dumps(texts, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
     write("en-US", EN, SKILL["en-US"])
     write("da-DK", DA, SKILL["da-DK"])
-    missing = set(EN) ^ set(DA)
-    print("en and da differ:", sorted(missing)) if missing else print("en-US and da-DK written")
+    langs = {"da-DK": DA}
+    for f in sorted((ROOT / "tools" / "lang").glob("*.py")):
+        spec = importlib.util.spec_from_file_location(f.stem, f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        lang = f.stem.replace("_", "-")
+        write(lang, mod.TEXTS, mod.SKILL)
+        langs[lang] = mod.TEXTS
+    bad = {lang: sorted(set(EN) ^ set(texts)) for lang, texts in langs.items() if set(EN) ^ set(texts)}
+    print("differ from en-US:", bad) if bad else print("written:", "en-US", *langs)

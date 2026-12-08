@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Programmeringslärare",
+ "description": "En tålmodig lärare i programmering: vad ett program är, loopar, om och annars, variabler, händelser, funktioner och listor – och från årskurs 4 att läsa riktig Python på skärmen. Svarar på frågor som \"vad är en loop?\" och öppnar lektionen som hör till i Emkay Blocks, så att du kan prova själv.",
+ "examples": [
+  "Lär mig programmering",
+  "Vad är en loop?",
+  "Hur gör man en loop i Python?",
+  "Vad är en variabel?",
+  "Programmeringsquiz",
+  "Låt oss öva på att läsa kod"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

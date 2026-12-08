@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Programazio irakaslea",
+ "description": "Programazio irakasle pazientea: zer den programa bat, begiztak, baldin eta bestela, aldagaiak, gertaerak, funtzioak eta zerrendak – eta Lehen Hezkuntzako 4. mailatik aurrera, benetako Python pantailan irakurtzea. \"Zer da begizta bat?\" bezalako galderak erantzuten ditu, eta Emkay Blocks-en dagokion ikasgaia irekitzen du zuk zeuk probatzeko.",
+ "examples": [
+  "Irakatsi programatzen",
+  "Zer da begizta bat?",
+  "Nola egiten da begizta bat Pythonen?",
+  "Zer da aldagai bat?",
+  "Programazio lehiaketa",
+  "Ariketa dezagun kodea irakurtzen"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

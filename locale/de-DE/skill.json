@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Programmierlehrer",
+ "description": "Ein geduldiger Lehrer fürs Programmieren: was ein Programm ist, Schleifen, wenn und sonst, Variablen, Ereignisse, Funktionen und Listen – und ab der 4. Klasse echtes Python auf dem Bildschirm lesen. Beantwortet Fragen wie \"was ist eine Schleife?\" und öffnet die passende Lektion in Emkay Blocks, damit du es selbst ausprobieren kannst.",
+ "examples": [
+  "Bring mir Programmieren bei",
+  "Was ist eine Schleife?",
+  "Wie macht man eine Schleife in Python?",
+  "Was ist eine Variable?",
+  "Programmierquiz",
+  "Lass uns Code lesen üben"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

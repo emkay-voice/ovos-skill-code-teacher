@@ -1,0 +1,1 @@
+Numa skill do OpenVoiceOS, um tratador de intenção é um evento: quando a frase de hello.intent é dita, corre a função por baixo.

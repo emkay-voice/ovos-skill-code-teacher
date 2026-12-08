@@ -51,7 +51,9 @@ the assistant.
 
 ## Languages
 
-English and Danish for now; the other Emkay languages follow.
+All of Emkay's languages: English, Danish, German, Swedish, Norwegian, Dutch, French, Spanish, Catalan,
+Galician, Basque, Italian and Portuguese (Portugal and Brazil). English and Danish are in `tools/make_locale.py`,
+the others in `tools/lang/` – `python tools/make_locale.py` writes them all.
 
 ## Category
 **Education**

@@ -1,0 +1,1 @@
+range({n}) zählt {n} Mal – also wird die Zeile in der Schleife {n} Mal gemacht.

@@ -1,0 +1,1 @@
+Dans une skill OpenVoiceOS, un gestionnaire d'intention est un événement : quand la phrase de hello.intent est dite, la fonction en dessous s'exécute.

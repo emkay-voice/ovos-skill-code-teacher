@@ -1,0 +1,1 @@
+In Python schreibst du import random, und random.randint(1, 6) wählt eine Zahl von 1 bis 6 – ein Würfel.

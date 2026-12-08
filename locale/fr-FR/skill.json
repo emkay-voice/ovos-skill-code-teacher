@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professeur de programmation",
+ "description": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Répond à des questions comme « qu'est-ce qu'une boucle ? » et ouvre la leçon correspondante dans Emkay Blocks pour essayer soi-même.",
+ "examples": [
+  "Apprends-moi la programmation",
+  "Qu'est-ce qu'une boucle ?",
+  "Comment on fait une boucle en Python ?",
+  "Qu'est-ce qu'une variable ?",
+  "Quiz de programmation",
+  "Entraînons-nous à lire du code"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

@@ -1,0 +1,1 @@
+In einem OpenVoiceOS-Skill ist ein Intent-Handler ein Ereignis: wenn der Satz in hello.intent gesagt wird, läuft die Funktion darunter.

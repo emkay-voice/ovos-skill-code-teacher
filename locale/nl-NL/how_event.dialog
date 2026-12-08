@@ -1,0 +1,1 @@
+In een OpenVoiceOS-skill is een intent handler een gebeurtenis: als de zin in hello.intent gezegd wordt, draait de functie eronder.

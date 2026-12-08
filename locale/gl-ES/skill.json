@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Mestre de programación",
+ "description": "Un mestre paciente de programación: que é un programa, os bucles, se e se non, as variables, os eventos, as funcións e as listas – e dende 4º de primaria, ler Python de verdade na pantalla. Responde preguntas como \"que é un bucle?\" e abre a lección que toca en Emkay Blocks para que o probes ti mesmo.",
+ "examples": [
+  "Ensíname a programar",
+  "Que é un bucle?",
+  "Como se fai un bucle en Python?",
+  "Que é unha variable?",
+  "Concurso de programación",
+  "Imos practicar a ler código"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

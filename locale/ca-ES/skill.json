@@ -1,0 +1,28 @@
+{
+ "skill_id": "ovos-skill-code-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-code-teacher",
+ "package_name": "ovos-skill-code-teacher",
+ "pip_spec": "ovos-skill-code-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de programació",
+ "description": "Un professor pacient de programació: què és un programa, els bucles, si i si no, les variables, els esdeveniments, les funcions i les llistes – i des de 4t de primària, llegir Python de veritat a la pantalla. Respon preguntes com \"què és un bucle?\" i obre la lliçó que toca a Emkay Blocks perquè ho provis tu mateix.",
+ "examples": [
+  "Ensenya'm a programar",
+  "Què és un bucle?",
+  "Com es fa un bucle en Python?",
+  "Què és una variable?",
+  "Concurs de programació",
+  "Practiquem a llegir codi"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "programming",
+  "coding",
+  "python",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
+}

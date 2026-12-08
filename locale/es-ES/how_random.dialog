@@ -1,0 +1,1 @@
+En Python escribes import random, y random.randint(1, 6) elige un número del 1 al 6 – un dado.
