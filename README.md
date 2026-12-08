@@ -43,6 +43,10 @@ The topics by year (`curriculum/map.yaml`) are our own reading of "teknologifors
 Danish curricula from 2027/28: the youngest with the ideas, the middle years with variables,
 functions and lists, and from 4th grade reading Python.
 
+## A guide for teachers and parents
+
+[The guide](docs/guide/README.md) ([PDF](docs/guide/emkay-code-teacher-guide.pdf)): how a lesson goes, the lessons in Emkay Blocks and Emkay Code, a lesson plan per level with discussion questions, every topic with its questions, answers and explanations, the programs on the screen, the curriculum map, a worksheet per level and the answers to "what is …?". Most of it is generated from the teacher itself (`tools/make_guide.py`).
+
 ## Settings
 
 In the control panel, under *Code teacher*: the learners and their progress (as PDF), problems per
