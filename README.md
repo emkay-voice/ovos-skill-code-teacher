@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Code Teacher
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Code Teacher
 
 A patient teacher of programming: what a program is, loops, if and else, variables, events,
 functions and lists – and, from 4th grade, reading real Python on the screen. Asked "what is a
@@ -42,7 +42,7 @@ functions and lists, and from 4th grade reading Python.
 
 ## A guide for teachers and parents
 
-[The guide](docs/guide/README.md) ([PDF](docs/guide/emkay-code-teacher-guide.pdf)): how a lesson goes, the lessons in Emkay Blocks and Emkay Code, a lesson plan per level with discussion questions, every topic with its questions, answers and explanations, the programs on the screen, the curriculum map, a worksheet per level and the answers to "what is …?". Most of it is generated from the teacher itself (`tools/make_guide.py`).
+[The guide](https://github.com/emkay-voice/ovos-skill-code-teacher/blob/main/docs/guide/README.md) ([PDF](https://github.com/emkay-voice/ovos-skill-code-teacher/blob/main/docs/guide/emkay-code-teacher-guide.pdf)): how a lesson goes, the lessons in Emkay Blocks and Emkay Code, a lesson plan per level with discussion questions, every topic with its questions, answers and explanations, the programs on the screen, the curriculum map, a worksheet per level and the answers to "what is …?". Most of it is generated from the teacher itself (`tools/make_guide.py`).
 
 ## Keeping children safe, and calm mode
 
