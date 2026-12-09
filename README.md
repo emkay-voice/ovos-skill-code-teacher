@@ -10,7 +10,7 @@ works on any OpenVoiceOS.
 
 - "Teach me programming" – a lesson that fits the learner: I show you, we do one together, you practise
 - "Let's practise loops" / "Let's practise reading code"
-- "Programming quiz" – questions for several children, in turns
+- "Programming quiz" – questions for several players, in turns
 - "What is a loop?", "What is a variable?", "What is an algorithm?"
 - "How do you make a loop in Python?" – the answer, with the code on the screen
 - "How am I doing in programming?"
@@ -44,23 +44,25 @@ functions and lists, and from 4th grade reading Python.
 
 [The guide](https://github.com/emkay-voice/ovos-skill-code-teacher/blob/main/docs/guide/README.md) ([PDF](https://github.com/emkay-voice/ovos-skill-code-teacher/blob/main/docs/guide/emkay-code-teacher-guide.pdf)): how a lesson goes, the lessons in Emkay Blocks and Emkay Code, a lesson plan per level with discussion questions, every topic with its questions, answers and explanations, the programs on the screen, the curriculum map, a worksheet per level and the answers to "what is …?". Most of it is generated from the teacher itself (`tools/make_guide.py`).
 
-## Keeping children safe, and calm mode
+## Safe and calm
 
 Like every Emkay teacher, it is built on
 [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core), and so
-it has teacher-core's **safety layer**, which can't be turned off. If a child
+it has teacher-core's **safety layer**, which can't be turned off. If someone
 tells something serious – someone hurts them, they are afraid at home, they
 are being bullied, they want to hurt themselves – in the middle of a lesson
 too, the teacher answers calmly and kindly, never asks about it and never
-promises to keep it a secret, points to a grown-up the child feels safe with,
-gives the children's helpline of the child's country and the emergency
+promises to keep it a secret, points to a grown-up they feel safe with,
+gives the country's children's helpline and the emergency
 number, and stops. Nothing about it is kept – not even where parents can see
 the progress. The texts are not yet reviewed by people who work with
-children. See [teacher-core's docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md).
+children. A grown-up who tells something gets the same answer for now; an
+answer and a helpline for grown-ups is coming ([ovos-teacher-core#41](https://github.com/emkay-voice/ovos-teacher-core/issues/41)).
+See [teacher-core's docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md).
 
-A parent can turn on **calm mode** per learner in the control panel – short
+A grown-up in the home can turn on **calm mode** per learner in the control panel – short
 sentences, the same words each time, the plan said first, more time to answer
-– and **"I need a break"** works for every child. See
+– and **"I need a break"** works for everyone. See
 [teacher-core's docs/calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md).
 
 ## Settings
@@ -79,7 +81,7 @@ the others in `tools/lang/` – `python tools/make_locale.py` writes them all.
 **Education**
 
 ## Tags
-#education #programming #coding #python #teacher #kids #emkay
+#education #programming #coding #python #teacher #family #emkay
 
 ## License
 
