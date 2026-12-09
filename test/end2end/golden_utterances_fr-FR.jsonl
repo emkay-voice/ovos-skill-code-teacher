@@ -1,0 +1,15 @@
+{"utterance": "montre moi tous les exemples de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "montre tous les exemples", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "lance la démo du professeur de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "apprends moi la programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apprends moi à programmer", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "apprends moi à coder", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "où j'en suis en programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "mes progrès en programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "comment je m'en sors en programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "pose moi quelques questions de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "pose moi des questions de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "exercice rapide de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "quiz de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "on fait un quiz de programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "interroge moi sur la programmation", "lang": "fr-FR", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

@@ -1,0 +1,15 @@
+{"utterance": "erakutsi programazioko adibide guztiak", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "erakutsi adibide guztiak", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "hasi programazio irakaslearen demoa", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "irakatsi programatzen", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "irakatsi programazioa", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "programazio ikasgaia", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "nola noa programazioan", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "nire aurrerapena programazioan", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "noraino iritsi naiz programazioan", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "egin zenbait programazio galdera", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "egin programazio galdera", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "programazio ariketa azkarra", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "programazio lehiaketa", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "egin dezagun programazio lehiaketa bat", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "galdetu programazioari buruz", "lang": "eu-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

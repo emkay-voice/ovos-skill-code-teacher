@@ -1,0 +1,15 @@
+{"utterance": "amósame todos os exemplos de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "amósame todos os exemplos", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "pon a demo do mestre de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "ensíname programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "ensíname a programar", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lección de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "como vou en programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "o meu progreso en programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "ata onde cheguei en programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "faime unhas preguntas de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "faime algunhas preguntas de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "faime preguntas de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "concurso de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "imos facer un concurso de programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "pregúntame sobre programación", "lang": "gl-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

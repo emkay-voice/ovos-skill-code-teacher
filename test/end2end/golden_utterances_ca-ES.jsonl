@@ -1,0 +1,15 @@
+{"utterance": "ensenya'm tots els exemples de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "ensenya'm tots els exemples", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "engega la demo del professor de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "ensenya'm programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "ensenya'm a programar", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "lliçó de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "com vaig de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "el meu progrés en programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "fins on he arribat en programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "fes-me unes quantes preguntes de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "fes-me algunes preguntes de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "fes-me preguntes de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "concurs de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "qüestionari de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "fem un concurs de programació", "lang": "ca-ES", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}

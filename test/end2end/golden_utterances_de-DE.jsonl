@@ -1,0 +1,15 @@
+{"utterance": "zeig mir alle programmier beispiele", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "zeig alle beispiele", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "starte die programmierlehrer demo", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "demo.intent", "machine_generated": true}
+{"utterance": "bring mir programmieren bei", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "bring mir coden bei", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "programmier stunde", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "lesson.intent", "machine_generated": true}
+{"utterance": "wie gut bin ich im programmieren", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "mein fortschritt im programmieren", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "mein fortschritt beim programmieren", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "progress.intent", "machine_generated": true}
+{"utterance": "gib mir ein paar programmierfragen", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "gib mir programmierfragen", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "schnelle programmierübung", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quick.intent", "machine_generated": true}
+{"utterance": "programmierquiz", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "programmier quiz", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
+{"utterance": "coding quiz", "lang": "de-DE", "skill_id": "ovos-skill-code-teacher.emkay-voice", "intent_label": "quiz.intent", "machine_generated": true}
