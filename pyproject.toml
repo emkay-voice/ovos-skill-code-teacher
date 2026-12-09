@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-code-teacher"
-version = "0.1.3"
+version = "0.1.4"
 description = "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and reading real Python on the screen. Answers questions like \"what is a loop?\" and opens the lesson in Emkay Blocks to try it. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
