@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Profesor de programación",
- "description": "Un profesor paciente de programación: qué es un programa, los bucles, si y si no, las variables, los eventos, las funciones y las listas – y desde 4.º de primaria, leer Python de verdad en la pantalla. Responde a preguntas como \"¿qué es un bucle?\" y abre la lección que toca en Emkay Blocks para probarlo tú mismo.",
+ "description": "Un profesor paciente de programación: qué es un programa, los bucles, si y si no, las variables, los eventos, las funciones y las listas – y desde 4.º de primaria, leer Python de verdad en la pantalla. Responde a preguntas como \"¿qué es un bucle?\" y abre la lección que toca en Emkay Blocks para probarlo tú mismo. Los textos todavía no los han revisado profesionales.",
  "examples": [
   "Enséñame programación.",
   "¿Me enseñas los bucles?",

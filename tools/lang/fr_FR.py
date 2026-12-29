@@ -1,6 +1,6 @@
 """The code teacher in French."""
 SKILL = {"name": "Professeur de programmation",
-         "description": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Répond à des questions comme « qu'est-ce qu'une boucle ? » et ouvre la leçon correspondante dans Emkay Blocks pour essayer soi-même.",
+         "description": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Répond à des questions comme « qu'est-ce qu'une boucle ? » et ouvre la leçon correspondante dans Emkay Blocks pour essayer soi-même. Les textes n'ont pas encore été relus par des professionnels.",
          "examples": ["Apprends-moi la programmation", "Qu'est-ce qu'une boucle ?", "Comment on fait une boucle en Python ?",
                       "Qu'est-ce qu'une variable ?", "Quiz de programmation", "Entraînons-nous à lire du code"],
          "intro": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Dis « apprends-moi la programmation », « quiz de programmation » ou demande « qu'est-ce qu'une boucle ? ». Après une réponse, la leçon correspondante dans Emkay Blocks s'affiche en QR code pour essayer soi-même."}

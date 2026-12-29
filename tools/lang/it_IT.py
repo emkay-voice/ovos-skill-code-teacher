@@ -1,6 +1,6 @@
 """The code teacher in Italian."""
 SKILL = {"name": "Insegnante di programmazione",
-         "description": "Un insegnante paziente di programmazione: cos'è un programma, i cicli, se e altrimenti, le variabili, gli eventi, le funzioni e le liste – e dalla quarta elementare, leggere vero Python sullo schermo. Risponde a domande come \"cos'è un ciclo?\" e apre la lezione giusta in Emkay Blocks per provarlo da solo.",
+         "description": "Un insegnante paziente di programmazione: cos'è un programma, i cicli, se e altrimenti, le variabili, gli eventi, le funzioni e le liste – e dalla quarta elementare, leggere vero Python sullo schermo. Risponde a domande come \"cos'è un ciclo?\" e apre la lezione giusta in Emkay Blocks per provarlo da solo. I testi non sono ancora stati rivisti da professionisti.",
          "examples": ["Insegnami a programmare", "Cos'è un ciclo?", "Come si fa un ciclo in Python?",
                       "Cos'è una variabile?", "Quiz di programmazione", "Esercitiamoci a leggere il codice"],
          "intro": "Un insegnante paziente di programmazione: cos'è un programma, i cicli, se e altrimenti, le variabili, gli eventi, le funzioni e le liste – e dalla quarta elementare, leggere vero Python sullo schermo. Di' \"insegnami a programmare\", \"quiz di programmazione\" o chiedi \"cos'è un ciclo?\". Dopo una risposta, la lezione giusta in Emkay Blocks viene mostrata come codice QR per provarla da soli."}

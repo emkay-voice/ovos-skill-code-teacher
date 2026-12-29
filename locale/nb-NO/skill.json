@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Programmeringslærer",
- "description": "En tålmodig lærer i programmering: hva et program er, løkker, hvis og ellers, variabler, hendelser, funksjoner og lister – og fra 4. trinn å lese ekte Python på skjermen. Svarer på spørsmål som \"hva er en løkke?\" og åpner leksjonen som hører til i Emkay Blocks, så du kan prøve selv.",
+ "description": "En tålmodig lærer i programmering: hva et program er, løkker, hvis og ellers, variabler, hendelser, funksjoner og lister – og fra 4. trinn å lese ekte Python på skjermen. Svarer på spørsmål som \"hva er en løkke?\" og åpner leksjonen som hører til i Emkay Blocks, så du kan prøve selv. Tekstene er ennå ikke gjennomgått av fagfolk.",
  "examples": [
   "Lær meg programmering.",
   "Kan du lære meg løkker?",

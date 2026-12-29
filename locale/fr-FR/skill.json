@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Professeur de programmation",
- "description": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Répond à des questions comme « qu'est-ce qu'une boucle ? » et ouvre la leçon correspondante dans Emkay Blocks pour essayer soi-même.",
+ "description": "Un professeur patient de programmation : ce qu'est un programme, les boucles, si et sinon, les variables, les événements, les fonctions et les listes – et à partir du CM1, lire du vrai Python à l'écran. Répond à des questions comme « qu'est-ce qu'une boucle ? » et ouvre la leçon correspondante dans Emkay Blocks pour essayer soi-même. Les textes n'ont pas encore été relus par des professionnels.",
  "examples": [
   "Apprends-moi la programmation.",
   "Tu peux m'apprendre les boucles ?",

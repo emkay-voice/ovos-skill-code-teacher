@@ -362,11 +362,11 @@ DA = {
 
 SKILL = {
  "en-US": {"name": "Code Teacher",
-           "description": "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen. Answers questions like \"what is a loop?\", and opens the matching lesson in Emkay Blocks to try it yourself.",
+           "description": "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen. Answers questions like \"what is a loop?\", and opens the matching lesson in Emkay Blocks to try it yourself. The texts have not been reviewed by professionals yet.",
            "examples": ["Teach me programming", "What is a loop?", "How do you make a loop in Python?",
                         "What is a variable?", "Programming quiz", "Let's practise reading code"]},
  "da-DK": {"name": "Programmeringslærer",
-           "description": "En tålmodig lærer i programmering: hvad et program er, løkker, hvis og ellers, variabler, begivenheder, funktioner og lister – og fra 4. klasse at læse rigtig Python på skærmen. Svarer på spørgsmål som \"hvad er en løkke?\" og åbner den tilsvarende lektion i Emkay Blocks, så du selv kan prøve.",
+           "description": "En tålmodig lærer i programmering: hvad et program er, løkker, hvis og ellers, variabler, begivenheder, funktioner og lister – og fra 4. klasse at læse rigtig Python på skærmen. Svarer på spørgsmål som \"hvad er en løkke?\" og åbner den tilsvarende lektion i Emkay Blocks, så du selv kan prøve. Teksterne er ikke gennemset af fagfolk endnu.",
            "examples": ["Lær mig programmering", "Hvad er en løkke?", "Hvordan laver man en løkke i Python?",
                         "Hvad er en variabel?", "Programmeringsquiz", "Lad os øve at læse kode"]},
 }
