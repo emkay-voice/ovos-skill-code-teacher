@@ -1,6 +1,6 @@
 """The code teacher in Swedish."""
 SKILL = {"name": "Programmeringslärare",
-         "description": "En tålmodig lärare i programmering: vad ett program är, loopar, om och annars, variabler, händelser, funktioner och listor – och från årskurs 4 att läsa riktig Python på skärmen. Svarar på frågor som \"vad är en loop?\" och öppnar lektionen som hör till i Emkay Blocks, så att du kan prova själv.",
+         "description": "En tålmodig lärare i programmering: vad ett program är, loopar, om och annars, variabler, händelser, funktioner och listor – och från årskurs 4 att läsa riktig Python på skärmen. Svarar på frågor som \"vad är en loop?\" och öppnar lektionen som hör till i Emkay Blocks, så att du kan prova själv. Texterna är ännu inte granskade av fackfolk.",
          "examples": ["Lär mig programmering", "Vad är en loop?", "Hur gör man en loop i Python?",
                       "Vad är en variabel?", "Programmeringsquiz", "Låt oss öva på att läsa kod"],
          "intro": "En tålmodig lärare i programmering: vad ett program är, loopar, om och annars, variabler, händelser, funktioner och listor – och från årskurs 4 att läsa riktig Python på skärmen. Säg \"lär mig programmering\", \"programmeringsquiz\" eller fråga \"vad är en loop?\". Efter ett svar visas lektionen som hör till i Emkay Blocks som en QR-kod, så att man kan prova själv."}

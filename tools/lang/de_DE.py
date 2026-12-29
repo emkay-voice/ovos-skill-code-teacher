@@ -1,6 +1,6 @@
 """The code teacher in German."""
 SKILL = {"name": "Programmierlehrer",
-         "description": "Ein geduldiger Lehrer fürs Programmieren: was ein Programm ist, Schleifen, wenn und sonst, Variablen, Ereignisse, Funktionen und Listen – und ab der 4. Klasse echtes Python auf dem Bildschirm lesen. Beantwortet Fragen wie \"was ist eine Schleife?\" und öffnet die passende Lektion in Emkay Blocks, damit du es selbst ausprobieren kannst.",
+         "description": "Ein geduldiger Lehrer fürs Programmieren: was ein Programm ist, Schleifen, wenn und sonst, Variablen, Ereignisse, Funktionen und Listen – und ab der 4. Klasse echtes Python auf dem Bildschirm lesen. Beantwortet Fragen wie \"was ist eine Schleife?\" und öffnet die passende Lektion in Emkay Blocks, damit du es selbst ausprobieren kannst. Die Texte sind noch nicht von Fachleuten geprüft.",
          "examples": ["Bring mir Programmieren bei", "Was ist eine Schleife?", "Wie macht man eine Schleife in Python?",
                       "Was ist eine Variable?", "Programmierquiz", "Lass uns Code lesen üben"],
          "intro": "Ein geduldiger Lehrer fürs Programmieren: was ein Programm ist, Schleifen, wenn und sonst, Variablen, Ereignisse, Funktionen und Listen – und ab der 4. Klasse echtes Python auf dem Bildschirm lesen. Sag \"bring mir Programmieren bei\", \"Programmierquiz\" oder frag \"was ist eine Schleife?\". Nach einer Antwort wird die passende Lektion in Emkay Blocks als QR-Code gezeigt, damit man es selbst ausprobieren kann."}

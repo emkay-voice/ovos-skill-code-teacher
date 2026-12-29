@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Insegnante di programmazione",
- "description": "Un insegnante paziente di programmazione: cos'è un programma, i cicli, se e altrimenti, le variabili, gli eventi, le funzioni e le liste – e dalla quarta elementare, leggere vero Python sullo schermo. Risponde a domande come \"cos'è un ciclo?\" e apre la lezione giusta in Emkay Blocks per provarlo da solo.",
+ "description": "Un insegnante paziente di programmazione: cos'è un programma, i cicli, se e altrimenti, le variabili, gli eventi, le funzioni e le liste – e dalla quarta elementare, leggere vero Python sullo schermo. Risponde a domande come \"cos'è un ciclo?\" e apre la lezione giusta in Emkay Blocks per provarlo da solo. I testi non sono ancora stati rivisti da professionisti.",
  "examples": [
-  "Insegnami programmazione.",
-  "Mi insegni i cicli?",
-  "Facciamo qualche esercizio delle variabili?",
-  "Spiegami se e altrimenti un'altra volta.",
-  "Ripassiamo le funzioni.",
-  "È ora di scuola!",
-  "Cosa impariamo oggi?",
+  "Insegnami a programmare",
   "Cos'è un ciclo?",
   "Come si fa un ciclo in Python?",
   "Cos'è una variabile?",
-  "Quiz di programmazione"
+  "Quiz di programmazione",
+  "Esercitiamoci a leggere il codice"
  ],
  "tags": [
   "emkay",
@@ -27,7 +22,7 @@
   "coding",
   "python",
   "teacher",
-  "family"
+  "kids"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
 }

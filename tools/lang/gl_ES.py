@@ -1,6 +1,6 @@
 """The code teacher in Galician."""
 SKILL = {"name": "Mestre de programación",
-         "description": "Un mestre paciente de programación: que é un programa, os bucles, se e se non, as variables, os eventos, as funcións e as listas – e dende 4º de primaria, ler Python de verdade na pantalla. Responde preguntas como \"que é un bucle?\" e abre a lección que toca en Emkay Blocks para que o probes ti mesmo.",
+         "description": "Un mestre paciente de programación: que é un programa, os bucles, se e se non, as variables, os eventos, as funcións e as listas – e dende 4º de primaria, ler Python de verdade na pantalla. Responde preguntas como \"que é un bucle?\" e abre a lección que toca en Emkay Blocks para que o probes ti mesmo. Os textos aínda non os revisaron profesionais.",
          "examples": ["Ensíname a programar", "Que é un bucle?", "Como se fai un bucle en Python?",
                       "Que é unha variable?", "Concurso de programación", "Imos practicar a ler código"],
          "intro": "Un mestre paciente de programación: que é un programa, os bucles, se e se non, as variables, os eventos, as funcións e as listas – e dende 4º de primaria, ler Python de verdade na pantalla. Di \"ensíname a programar\", \"concurso de programación\" ou pregunta \"que é un bucle?\". Despois dunha resposta, a lección que toca en Emkay Blocks amósase como código QR para probalo un mesmo."}

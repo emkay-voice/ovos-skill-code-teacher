@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Programmeringslærer",
- "description": "En tålmodig lærer i programmering: hvad et program er, løkker, hvis og ellers, variabler, begivenheder, funktioner og lister – og fra 4. klasse at læse rigtig Python på skærmen. Svarer på spørgsmål som \"hvad er en løkke?\" og åbner den tilsvarende lektion i Emkay Blocks, så du selv kan prøve.",
+ "description": "En tålmodig lærer i programmering: hvad et program er, løkker, hvis og ellers, variabler, begivenheder, funktioner og lister – og fra 4. klasse at læse rigtig Python på skærmen. Svarer på spørgsmål som \"hvad er en løkke?\" og åbner den tilsvarende lektion i Emkay Blocks, så du selv kan prøve. Teksterne er ikke gennemset af fagfolk endnu.",
  "examples": [
-  "Lær mig programmering.",
-  "Kan du lære mig løkker?",
-  "Skal vi lave nogle opgaver i variabler?",
-  "Forklar mig hvis og ellers.",
-  "Lad os repetere funktioner.",
-  "Skoletid!",
-  "Hvad skal vi lære i dag?",
+  "Lær mig programmering",
   "Hvad er en løkke?",
   "Hvordan laver man en løkke i Python?",
   "Hvad er en variabel?",
-  "Programmeringsquiz"
+  "Programmeringsquiz",
+  "Lad os øve at læse kode"
  ],
  "tags": [
   "emkay",
@@ -27,7 +22,7 @@
   "coding",
   "python",
   "teacher",
-  "family"
+  "kids"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
 }

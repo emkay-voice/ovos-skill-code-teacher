@@ -1,6 +1,6 @@
 """The code teacher in Brazilian Portuguese."""
 SKILL = {"name": "Professor de programação",
-         "description": "Um professor paciente de programação: o que é um programa, laços, se e senão, variáveis, eventos, funções e listas – e a partir do 4º ano, ler Python de verdade na tela. Responde a perguntas como \"o que é um laço?\" e abre a lição certa no Emkay Blocks para você testar sozinho.",
+         "description": "Um professor paciente de programação: o que é um programa, laços, se e senão, variáveis, eventos, funções e listas – e a partir do 4º ano, ler Python de verdade na tela. Responde a perguntas como \"o que é um laço?\" e abre a lição certa no Emkay Blocks para você testar sozinho. Os textos ainda não foram revisados por profissionais.",
          "examples": ["Me ensine a programar", "O que é um laço?", "Como se faz um laço em Python?",
                       "O que é uma variável?", "Quiz de programação", "Vamos praticar a leitura de código"],
          "intro": "Um professor paciente de programação: o que é um programa, laços, se e senão, variáveis, eventos, funções e listas – e a partir do 4º ano, ler Python de verdade na tela. Diga \"me ensine a programar\", \"quiz de programação\" ou pergunte \"o que é um laço?\". Depois de uma resposta, a lição certa no Emkay Blocks aparece como código QR para testar sozinho."}

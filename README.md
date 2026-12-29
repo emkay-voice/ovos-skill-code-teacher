@@ -1,5 +1,8 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Code Teacher
 
+> **Not reviewed by professionals** – none of the texts have been read through
+> by teachers or other professionals yet. Corrections are very welcome as an issue.
+
 A patient teacher of programming: what a program is, loops, if and else, variables, events,
 functions and lists – and, from 4th grade, reading real Python on the screen. Asked "what is a
 loop?", it explains with an example from the assistant's own world, and opens the matching lesson

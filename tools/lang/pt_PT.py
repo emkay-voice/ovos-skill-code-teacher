@@ -1,6 +1,6 @@
 """The code teacher in European Portuguese."""
 SKILL = {"name": "Professor de programação",
-         "description": "Um professor paciente de programação: o que é um programa, ciclos, se e senão, variáveis, eventos, funções e listas – e a partir do 4.º ano, ler Python a sério no ecrã. Responde a perguntas como \"o que é um ciclo?\" e abre a lição certa no Emkay Blocks para experimentares sozinho.",
+         "description": "Um professor paciente de programação: o que é um programa, ciclos, se e senão, variáveis, eventos, funções e listas – e a partir do 4.º ano, ler Python a sério no ecrã. Responde a perguntas como \"o que é um ciclo?\" e abre a lição certa no Emkay Blocks para experimentares sozinho. Os textos ainda não foram revistos por profissionais.",
          "examples": ["Ensina-me a programar", "O que é um ciclo?", "Como se faz um ciclo em Python?",
                       "O que é uma variável?", "Quiz de programação", "Vamos praticar a ler código"],
          "intro": "Um professor paciente de programação: o que é um programa, ciclos, se e senão, variáveis, eventos, funções e listas – e a partir do 4.º ano, ler Python a sério no ecrã. Diz \"ensina-me a programar\", \"quiz de programação\" ou pergunta \"o que é um ciclo?\". Depois de uma resposta, a lição certa no Emkay Blocks aparece como código QR para experimentar sozinho."}

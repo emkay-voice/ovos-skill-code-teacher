@@ -1,6 +1,6 @@
 """The code teacher in Norwegian (bokmål)."""
 SKILL = {"name": "Programmeringslærer",
-         "description": "En tålmodig lærer i programmering: hva et program er, løkker, hvis og ellers, variabler, hendelser, funksjoner og lister – og fra 4. trinn å lese ekte Python på skjermen. Svarer på spørsmål som \"hva er en løkke?\" og åpner leksjonen som hører til i Emkay Blocks, så du kan prøve selv.",
+         "description": "En tålmodig lærer i programmering: hva et program er, løkker, hvis og ellers, variabler, hendelser, funksjoner og lister – og fra 4. trinn å lese ekte Python på skjermen. Svarer på spørsmål som \"hva er en løkke?\" og åpner leksjonen som hører til i Emkay Blocks, så du kan prøve selv. Tekstene er ennå ikke gjennomgått av fagfolk.",
          "examples": ["Lær meg programmering", "Hva er en løkke?", "Hvordan lager man en løkke i Python?",
                       "Hva er en variabel?", "Programmeringsquiz", "La oss øve på å lese kode"],
          "intro": "En tålmodig lærer i programmering: hva et program er, løkker, hvis og ellers, variabler, hendelser, funksjoner og lister – og fra 4. trinn å lese ekte Python på skjermen. Si \"lær meg programmering\", \"programmeringsquiz\" eller spør \"hva er en løkke?\". Etter et svar vises leksjonen som hører til i Emkay Blocks som en QR-kode, så man kan prøve selv."}

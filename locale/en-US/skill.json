@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Code Teacher",
- "description": "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen. Answers questions like \"what is a loop?\", and opens the matching lesson in Emkay Blocks to try it yourself.",
+ "description": "A patient teacher of programming: what a program is, loops, if and else, variables, events, functions and lists – and from 4th grade reading real Python on the screen. Answers questions like \"what is a loop?\", and opens the matching lesson in Emkay Blocks to try it yourself. The texts have not been reviewed by professionals yet.",
  "examples": [
-  "Teach me programming.",
-  "Can you teach me loops?",
-  "Shall we do some variables exercises?",
-  "Explain if and else to me.",
-  "Let's revise functions.",
-  "School time!",
-  "What shall we learn today?",
+  "Teach me programming",
   "What is a loop?",
   "How do you make a loop in Python?",
   "What is a variable?",
-  "Programming quiz"
+  "Programming quiz",
+  "Let's practise reading code"
  ],
  "tags": [
   "emkay",
@@ -27,7 +22,7 @@
   "coding",
   "python",
   "teacher",
-  "family"
+  "kids"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
 }

@@ -6,19 +6,14 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Mestre de programación",
- "description": "Un mestre paciente de programación: que é un programa, os bucles, se e se non, as variables, os eventos, as funcións e as listas – e dende 4º de primaria, ler Python de verdade na pantalla. Responde preguntas como \"que é un bucle?\" e abre a lección que toca en Emkay Blocks para que o probes ti mesmo.",
+ "description": "Un mestre paciente de programación: que é un programa, os bucles, se e se non, as variables, os eventos, as funcións e as listas – e dende 4º de primaria, ler Python de verdade na pantalla. Responde preguntas como \"que é un bucle?\" e abre a lección que toca en Emkay Blocks para que o probes ti mesmo. Os textos aínda non os revisaron profesionais.",
  "examples": [
-  "Ensíname programación.",
-  "Podes ensinarme os bucles?",
-  "Facemos uns exercicios das variables?",
-  "Explícame se e se non outra vez.",
-  "Imos repasar as funcións.",
-  "É hora da escola!",
-  "Que imos aprender hoxe?",
+  "Ensíname a programar",
   "Que é un bucle?",
   "Como se fai un bucle en Python?",
   "Que é unha variable?",
-  "Concurso de programación"
+  "Concurso de programación",
+  "Imos practicar a ler código"
  ],
  "tags": [
   "emkay",
@@ -27,7 +22,7 @@
   "coding",
   "python",
   "teacher",
-  "family"
+  "kids"
  ],
  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-teacher/main/icon.png"
 }

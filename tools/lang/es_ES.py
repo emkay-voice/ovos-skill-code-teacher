@@ -1,6 +1,6 @@
 """The code teacher in Spanish."""
 SKILL = {"name": "Profesor de programación",
-         "description": "Un profesor paciente de programación: qué es un programa, los bucles, si y si no, las variables, los eventos, las funciones y las listas – y desde 4.º de primaria, leer Python de verdad en la pantalla. Responde a preguntas como \"¿qué es un bucle?\" y abre la lección que toca en Emkay Blocks para probarlo tú mismo.",
+         "description": "Un profesor paciente de programación: qué es un programa, los bucles, si y si no, las variables, los eventos, las funciones y las listas – y desde 4.º de primaria, leer Python de verdad en la pantalla. Responde a preguntas como \"¿qué es un bucle?\" y abre la lección que toca en Emkay Blocks para probarlo tú mismo. Los textos todavía no los han revisado profesionales.",
          "examples": ["Enséñame a programar", "¿Qué es un bucle?", "¿Cómo se hace un bucle en Python?",
                       "¿Qué es una variable?", "Concurso de programación", "Vamos a practicar a leer código"],
          "intro": "Un profesor paciente de programación: qué es un programa, los bucles, si y si no, las variables, los eventos, las funciones y las listas – y desde 4.º de primaria, leer Python de verdad en la pantalla. Di \"enséñame a programar\", \"concurso de programación\" o pregunta \"¿qué es un bucle?\". Después de una respuesta, la lección que toca en Emkay Blocks se muestra como código QR para probarlo uno mismo."}

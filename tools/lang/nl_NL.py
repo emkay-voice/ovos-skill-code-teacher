@@ -1,6 +1,6 @@
 """The code teacher in Dutch."""
 SKILL = {"name": "Programmeerleraar",
-         "description": "Een geduldige leraar programmeren: wat een programma is, lussen, als en anders, variabelen, gebeurtenissen, functies en lijsten – en vanaf groep 6 echte Python lezen op het scherm. Beantwoordt vragen als \"wat is een lus?\" en opent de bijbehorende les in Emkay Blocks, zodat je het zelf kunt proberen.",
+         "description": "Een geduldige leraar programmeren: wat een programma is, lussen, als en anders, variabelen, gebeurtenissen, functies en lijsten – en vanaf groep 6 echte Python lezen op het scherm. Beantwoordt vragen als \"wat is een lus?\" en opent de bijbehorende les in Emkay Blocks, zodat je het zelf kunt proberen. De teksten zijn nog niet nagekeken door vakmensen.",
          "examples": ["Leer me programmeren", "Wat is een lus?", "Hoe maak je een lus in Python?",
                       "Wat is een variabele?", "Programmeerquiz", "Laten we code lezen oefenen"],
          "intro": "Een geduldige leraar programmeren: wat een programma is, lussen, als en anders, variabelen, gebeurtenissen, functies en lijsten – en vanaf groep 6 echte Python lezen op het scherm. Zeg \"leer me programmeren\", \"programmeerquiz\" of vraag \"wat is een lus?\". Na een antwoord wordt de bijbehorende les in Emkay Blocks als QR-code getoond, zodat je het zelf kunt proberen."}

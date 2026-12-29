@@ -1,6 +1,6 @@
 """The code teacher in Basque."""
 SKILL = {"name": "Programazio irakaslea",
-         "description": "Programazio irakasle pazientea: zer den programa bat, begiztak, baldin eta bestela, aldagaiak, gertaerak, funtzioak eta zerrendak – eta Lehen Hezkuntzako 4. mailatik aurrera, benetako Python pantailan irakurtzea. \"Zer da begizta bat?\" bezalako galderak erantzuten ditu, eta Emkay Blocks-en dagokion ikasgaia irekitzen du zuk zeuk probatzeko.",
+         "description": "Programazio irakasle pazientea: zer den programa bat, begiztak, baldin eta bestela, aldagaiak, gertaerak, funtzioak eta zerrendak – eta Lehen Hezkuntzako 4. mailatik aurrera, benetako Python pantailan irakurtzea. \"Zer da begizta bat?\" bezalako galderak erantzuten ditu, eta Emkay Blocks-en dagokion ikasgaia irekitzen du zuk zeuk probatzeko. Testuak oraindik ez dituzte profesionalek berrikusi.",
          "examples": ["Irakatsi programatzen", "Zer da begizta bat?", "Nola egiten da begizta bat Pythonen?",
                       "Zer da aldagai bat?", "Programazio lehiaketa", "Ariketa dezagun kodea irakurtzen"],
          "intro": "Programazio irakasle pazientea: zer den programa bat, begiztak, baldin eta bestela, aldagaiak, gertaerak, funtzioak eta zerrendak – eta Lehen Hezkuntzako 4. mailatik aurrera, benetako Python pantailan irakurtzea. Esan \"irakatsi programatzen\", \"programazio lehiaketa\" edo galdetu \"zer da begizta bat?\". Erantzun baten ondoren, Emkay Blocks-en dagokion ikasgaia QR kode gisa erakusten da, norberak probatzeko."}
